@@ -1,0 +1,15 @@
+export const stockList = [
+    { name: 'Reliance Industries Ltd.', symbol: 'RELIANCE.NS' },
+    { name: 'Tata Consultancy Services Ltd.', symbol: 'TCS.NS' },
+    { name: 'HDFC Bank Ltd.', symbol: 'HDFCBANK.NS' },
+    { name: 'Infosys Ltd.', symbol: 'INFY.NS' },
+    { name: 'ICICI Bank Ltd.', symbol: 'ICICIBANK.NS' },
+    { name: 'Hindustan Unilever Ltd.', symbol: 'HINDUNILVR.NS' },
+    { name: 'State Bank of India', symbol: 'SBIN.NS' },
+    { name: 'Bharti Airtel Ltd.', symbol: 'BHARTIARTL.NS' },
+    { name: 'ITC Ltd.', symbol: 'ITC.NS' },
+    { name: 'Larsen & Toubro Ltd.', symbol: 'LT.NS' },
+    { name: 'Apple Inc.', symbol: 'AAPL' },
+    { name: 'Microsoft Corporation', symbol: 'MSFT' },
+    { name: 'Alphabet Inc. (Google)', symbol: 'GOOGL' },
+];
